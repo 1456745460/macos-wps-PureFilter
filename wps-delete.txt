@@ -1,0 +1,78 @@
+# WPS Office 净化版 删除清单（每行一个 addon 名，会同时删 Resources 和 Frameworks 两处的同名目录）
+# 注意：不要加 skins/*_vip（浅色主题用的就是它，删了首页「本地/分享」标签会变黑块）
+# 不要删 PurchaseSDK.framework / libksmacpurchasesdk.dylib（ksolite 直接链接）
+
+# 一、更新 / 新版本提示
+kwpsupdateui
+kwhatsnew
+kwebwhatsnew
+
+# 二、广告 / 运营弹窗 / 推送 / 推广
+koperationstrategy
+koperationdocstrategy
+kpromotionstrategy
+kcorppromotipsmgr
+kwebstartupoperation
+kweblingxipromo
+kwebmemberrenewalpopup
+kpubaigcbox
+kappmarket
+kpromeappmarket
+messagepush
+cloudpushsdk
+kaipushsdk
+kmessagecentersdk
+kmessagecentersrv
+kwebmessagecenterpanel
+klearningtips
+ktipsmanager
+ktipsclientmanager
+kfileradarguide
+kstartguide
+kpromeaccountpanel
+kpromebrowser
+kpromechuangkit
+kpromeeducourse
+kpromeform
+kpromeprocesson
+kpromeresume
+kprometheusjsapi
+kpromewebapp
+kpromewebappruninfo
+kpromeweblauncher
+kpromeworkarea
+
+# 三、WPS 云
+wpscloudsvrlaunch
+kaicloudsdk
+kcloudadapter
+kclouddocs
+kcloudfiledialog
+kclouduploader
+kothercloudservice
+yunbox
+yunkitapi
+qing
+kqingaccountsdk
+kqingdlg
+officespace
+kaichatclient
+kcooperatearea
+kwpscowork
+knewshare
+kwebdoccloudsync
+kwebwpsyunboxdoccloudsync
+kwebclouddrivesetting
+kwebadaptersyncfolder
+kwpscloudmodule
+kwpscloudskin
+kwebmobilescan
+kentcloudconfig
+
+# 四、会员 / 支付
+kspostpay
+kusercenter
+kbillcommon
+kprivilegeresource
+kcommonprivilege
+kprivilegerespack
